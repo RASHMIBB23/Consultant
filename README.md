@@ -2,7 +2,7 @@
 
 Simulated client project for **Brightwave Technologies** (400 employees, Bengaluru), built on a ServiceNow Personal Developer Instance.
 
-Repo: https://github.com/RASHMIIBB23/servicenow-employee-onboarding-automation
+
 
 ## Problem
 HR onboarded new hires through emails and spreadsheets. Laptops arrived late, badge requests were missed or duplicated, managers approved by replying "OK" (no audit trail), and HR had no visibility of status.
